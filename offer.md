@@ -1,6 +1,6 @@
-# EchoSelf Sovereign — The Offer
+# Voxidem Sovereign — The Offer
 
-**EchoSelf Sovereign is the Always-On You.**
+**Voxidem Sovereign is the Always-On You.**
 $2,400/month · Founding roster: 10 seats · Three-month founding term, then month to month
 
 ---
@@ -22,7 +22,7 @@ carries weight in their market — and who intend to keep it in front of that ma
 every day, in their own voice, under their own control, without spending their own
 week doing it.
 
-If you are still building toward that position, EchoSelf's lower tiers exist for
+If you are still building toward that position, Voxidem's lower tiers exist for
 exactly that stage. Sovereign begins where they end.
 
 ---
@@ -109,7 +109,7 @@ prices, because it is not software. The market evidence is documented in
 The cap is an operating limit: daily, white-glove delivery at this standard is a
 finite amount of work, and ten clients is what the desk holds without the standard
 slipping. When the ten seats are filled, the roster closes and new clients are
-offered a lower EchoSelf tier or a dated place in line — in that order, honestly.
+offered a lower Voxidem tier or a dated place in line — in that order, honestly.
 
 Seats are confirmed in the order first months are paid.
 

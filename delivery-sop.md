@@ -1,6 +1,6 @@
-# EchoSelf Sovereign — Delivery SOP (Agent Runbook)
+# Voxidem Sovereign — Delivery SOP (Agent Runbook)
 
-**Service:** EchoSelf Sovereign — white-glove digital-twin daily presence
+**Service:** Voxidem Sovereign — white-glove digital-twin daily presence
 **Price delivered against:** $2,400/month per client · founding roster cap: 10 seats
 **Operating model:** Agent-run end-to-end. The client gives ~30 minutes/week of raw
 input and approves through a queue they control. **Michael (owner) is approve-only
@@ -21,7 +21,7 @@ to a client.
 - A seat is **confirmed** only when the first month's payment has cleared. A
   conversation, however warm, holds nothing.
 - At 10 confirmed seats the roster is **closed**. New enquiries get, in order:
-  (a) an honest offer of a lower EchoSelf tier, or (b) a dated place in line.
+  (a) an honest offer of a lower Voxidem tier, or (b) a dated place in line.
   Never sell an eleventh seat, never keep a paid waitlist.
 - If delivery quality for any live client slips two weeks running (see §8 metrics),
   freeze new seat sales below 10 until quality recovers. The standard is the product.
@@ -77,7 +77,7 @@ and re-approved by the client.
 1. Build the voice profile from the archive + capture: sentence length, openers,
    vocabulary, punctuation and formatting habits, signature phrases, banned words.
 2. Train/provision the avatar (face + voice) with the avatar provider behind the
-   EchoSelf provider-adapter pattern — never a direct provider call from a script
+   Voxidem provider-adapter pattern — never a direct provider call from a script
    or route outside the adapter.
 3. Build the position library from the takes + Fact Sheet; every position is a
    retrievable, sourced entry (which recording or document it came from).

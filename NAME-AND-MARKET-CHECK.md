@@ -1,3 +1,5 @@
+> **RENAME NOTE — 2026-12-08:** The brand "EchoSelf" was renamed **Voxidem** on 2026-12-08 (Michael approved). The prestige tier is now **Voxidem Sovereign**; price and terms below are unchanged. This document is the original 2026-12-08 check and is kept verbatim as history — see `../voxidem/NAME-RENAME-2026-12-08.md` for the rename check and verdict.
+
 # EchoSelf Prestige Tier — Name and Market Check
 
 **Date checked:** 8 December 2026 (America/Chicago)
